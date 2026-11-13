@@ -15,6 +15,7 @@ vendor.audio.volte_band_limit.supported=true
 persist.vendor.camera.physical.num=4
 
 # Display
+vendor.display.disable_dynamic_fps=1
 vendor.display.override_doze_mode=1
 
 # Fingerprint

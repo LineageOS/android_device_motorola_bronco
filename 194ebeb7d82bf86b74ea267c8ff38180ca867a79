@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0e79537b_e198380d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38594
+      },
+      "writtenOn": "2026-11-13T16:41:11Z",
+      "side": 1,
+      "message": "Restoring. The remaining flicker had a second, independent cause: the SDM display HAL drops the panel to 60 Hz about 90 ms after every frame (dynamic fps), even with a fixed 144 Hz. That is addressed separately in https://review.lineageos.org/c/LineageOS/android_device_motorola_bronco/+/513253\n\nThis change is still needed: in the 60-144 Hz range, SurfaceFlinger itself switches rates on touch/idle, and at low brightness the panel\u0027s per-rate gamma mismatch makes those switches visible. The thresholds were already configured; only config_defaultRefreshRateInZone was missing, so the low zone never applied (mRefreshRateInLowZone: 0). Verified on 24.0-20261108 (Tianma NT37703 v2): no flicker at low brightness with this change.\n\nPS2 only changes the author email.",
+      "revId": "194ebeb7d82bf86b74ea267c8ff38180ca867a79",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}

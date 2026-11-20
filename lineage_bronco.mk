@@ -35,5 +35,5 @@ PRODUCT_GMS_CLIENTID_BASE := android-motorola
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
     DeviceProduct="bronco_g" \
-    BuildDesc="bronco_g-user 16 W1TBS36H.1-63-2-9 c74e7-5da0b6 release-keys MW-413" \
-    BuildFingerprint="motorola/bronco_g/bronco:16/W1TBS36H.1-63-2-9/c74e7-5da0b6:user/release-keys"
+    BuildDesc="bronco_g-user 16 W1TBS36H.1-63-2-10 8c37a1-50c247 release-keys MW-413" \
+    BuildFingerprint="motorola/bronco_g/bronco:16/W1TBS36H.1-63-2-10/8c37a1-50c247:user/release-keys"
